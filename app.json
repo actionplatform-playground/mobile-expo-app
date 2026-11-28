@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "mobile-expo-app",
+    "slug": "mobile-expo-app",
+    "version": "0.0.0",
+    "orientation": "portrait",
+    "scheme": "mobile-expo-app",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.actionplatformplayground.mobileexpoapp"
+    },
+    "android": {
+      "package": "com.actionplatformplayground.mobileexpoapp"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

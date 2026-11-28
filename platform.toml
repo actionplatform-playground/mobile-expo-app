@@ -1,0 +1,18 @@
+[project]
+name = "mobile-expo-app"
+type = "mobile"
+stack = "expo"
+template = "app"
+ci = "github"
+language = "node"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/mobile-expo-app"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
